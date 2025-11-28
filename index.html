@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <h2>Student<span>Dash</span></h2>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="profile.html">Profile</a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button id="themeToggle" class="btn small">Toggle Dark</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button id="menuBtn" class="icon-btn" aria-label="Toggle menu">☰</button>
+        <h1>Welcome, Student</h1>
+        <div class="topbar-right">
+          <button id="notifBtn" class="icon-btn" aria-label="Notifications">🔔</button>
+          <img src="avatar.svg" alt="avatar" class="avatar" />
+        </div>
+      </header>
+
+      <section class="cards" id="cardsContainer">
+      </section>
+
+      <section class="content">
+        <div class="box notifications" id="notificationsBox">
+          <h3>Notifications</h3>
+          <ul id="notifList"></ul>
+        </div>
+
+        <div class="box activity">
+          <h3>Recent Activity</h3>
+          <ul id="activityList"></ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
